@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<title>Verify Fix — Your Digital Access, Simplified</title>
+<meta name="claude:search" content="Verify Fix is a premium 3D landing page and demo dashboard for a service that guides people in Iran through account and identity verification for AI platforms and international websites. It has an animated 3D shield, orbital rings, glass service cards, login and register modals, a dark and light theme toggle, and a demonstration dashboard. Similar to a futuristic security startup site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Vazirmatn:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05060f;--bg2:#0a0d24;--fg:#eaf0ff;--mut:#8f9bc4;--card:rgba(255,255,255,.055);--bd:rgba(160,180,255,.16);--a1:#8b5cf6;--a2:#22d3ee;--a3:#3b82f6;--glow:0 0 40px rgba(139,92,246,.35);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme=light]{--bg:#f2f5ff;--bg2:#e4e9ff;--fg:#0e1230;--mut:#5a648c;--card:rgba(255,255,255,.7);--bd:rgba(70,80,160,.18);--glow:0 10px 40px rgba(99,102,241,.2)}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]):not([data-theme=light]){--bg:#f2f5ff}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px));height:100%}
+body{font:400 16px/1.6 Sora,system-ui,sans-serif;background:radial-gradient(1200px 700px at 80% -10%,color-mix(in srgb,var(--a1) 22%,transparent),transparent),radial-gradient(900px 600px at -10% 40%,color-mix(in srgb,var(--a3) 16%,transparent),transparent),var(--bg);color:var(--fg);overflow-x:hidden;transition:background .4s,color .4s}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--a2);outline-offset:3px}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}
+.glass{background:var(--card);border:1px solid var(--bd);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:22px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;padding:12px 0}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:10px 14px 10px 20px;border-radius:999px}
+.logo{font-weight:800;font-size:1.15rem;display:flex;align-items:center;gap:9px;margin-inline-end:auto;letter-spacing:-.02em}
+.logo i{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--a1),var(--a2));display:grid;place-items:center;box-shadow:var(--glow)}
+.links{display:flex;gap:4px}.links a{padding:8px 14px;border-radius:999px;color:var(--mut);font-size:.92rem;transition:.25s}.links a:hover{color:var(--fg);background:var(--card)}
+.btn{border:1px solid var(--bd);background:var(--card);padding:10px 20px;border-radius:999px;cursor:pointer;font-weight:600;font-size:.92rem;transition:transform .25s,box-shadow .25s,background .25s;display:inline-flex;gap:8px;align-items:center}
+.btn:hover{transform:translateY(-2px)}.btn.pri{background:linear-gradient(120deg,var(--a1),var(--a3) 60%,var(--a2));border:0;color:#fff;box-shadow:var(--glow)}.btn.pri:hover{box-shadow:0 0 56px rgba(34,211,238,.45)}
+.ico{width:40px;height:40px;padding:0;justify-content:center}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.burger{display:none}
+#hero{min-height:100svh;display:grid;align-items:center;padding:120px 0 60px;position:relative}
+#hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:center}
+h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.04;letter-spacing:-.04em;font-weight:800}
+h1 span{background:linear-gradient(100deg,var(--a2),var(--a1) 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fa{font-family:Vazirmatn,Sora,sans-serif;font-size:1.5rem;margin:18px 0 8px;color:var(--a2);font-weight:800}
+.lead{color:var(--mut);max-width:48ch;font-size:1.08rem}.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+#stage{position:relative;height:min(70vh,560px);min-height:360px}#stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+.status{position:absolute;inset-inline-start:2%;bottom:6%;padding:14px 18px;display:flex;gap:12px;align-items:center;animation:fl 6s ease-in-out infinite;font-size:.85rem}
+.status b{display:block}.dot{width:10px;height:10px;border-radius:50%;background:#34d399;box-shadow:0 0 12px #34d399}
+@keyframes fl{50%{transform:translateY(-12px)}}
+section{padding:96px 0}h2{font-size:clamp(1.9rem,4vw,3rem);letter-spacing:-.03em;line-height:1.1;margin-bottom:12px}.sub{color:var(--mut);max-width:56ch;margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{padding:26px;position:relative;transition:transform .2s ease-out,border-color .3s,box-shadow .3s;transform-style:preserve-3d}
+.card:hover{border-color:var(--a2);box-shadow:var(--glow)}
+.card .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin-bottom:18px;background:linear-gradient(135deg,color-mix(in srgb,var(--a1) 40%,transparent),color-mix(in srgb,var(--a2) 30%,transparent));transform:translateZ(30px);box-shadow:inset 0 0 0 1px var(--bd)}
+.card h3{font-size:1.1rem;margin-bottom:6px}.card p{color:var(--mut);font-size:.92rem;margin-bottom:16px}.more{color:var(--a2);font-weight:600;font-size:.9rem;background:none;border:0;cursor:pointer;padding:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}
+.steps::before{content:"";position:absolute;top:34px;left:16%;right:16%;height:2px;background:linear-gradient(90deg,var(--a1),var(--a2),var(--a1));background-size:200% 100%;animation:flow 3s linear infinite;opacity:.7}
+@keyframes flow{to{background-position:-200% 0}}
+.step{padding:26px;text-align:center;position:relative}.num{width:68px;height:68px;border-radius:50%;margin:-60px auto 16px;display:grid;place-items:center;font-weight:800;font-size:1.4rem;background:var(--bg2);border:2px solid var(--a2);box-shadow:var(--glow)}
+.step p{color:var(--mut);font-size:.92rem}
+.cta{padding:64px 28px;text-align:center;background:linear-gradient(135deg,color-mix(in srgb,var(--a1) 28%,transparent),color-mix(in srgb,var(--a3) 20%,transparent))}
+footer{padding:60px 0 40px;border-top:1px solid var(--bd);color:var(--mut);font-size:.9rem}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px}.fg h4{color:var(--fg);margin-bottom:10px}.fg a{display:block;padding:3px 0}.fg a:hover{color:var(--a2)}
+.note{margin-top:28px;font-size:.8rem;opacity:.8}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+.modal{position:fixed;inset:0;z-index:80;display:none;place-items:center;background:rgba(2,3,12,.65);backdrop-filter:blur(8px);padding:20px}.modal.on{display:grid}
+.box{width:min(420px,100%);padding:30px;animation:pop .35s cubic-bezier(.2,1.2,.4,1)}@keyframes pop{from{transform:scale(.92) translateY(14px);opacity:0}}
+.tabs{display:flex;gap:6px;padding:5px;border-radius:999px;background:var(--card);margin-bottom:20px}.tabs button{flex:1;border:0;background:none;padding:9px;border-radius:999px;cursor:pointer;font-weight:600;color:var(--mut)}.tabs .act{background:linear-gradient(120deg,var(--a1),var(--a3));color:#fff}
+label{display:block;font-size:.82rem;color:var(--mut);margin:12px 0 5px}
+input,select,textarea{width:100%;padding:12px 14px;border-radius:14px;background:var(--card);border:1px solid var(--bd)}input:focus,select:focus,textarea:focus{outline:none;border-color:var(--a2);box-shadow:0 0 0 3px rgba(34,211,238,.2)}
+select option{background:var(--bg2)}
+.row{display:flex;justify-content:space-between;align-items:center;margin:14px 0;font-size:.85rem}.row label{margin:0;display:flex;gap:8px;align-items:center}.row input{width:auto}
+.err{color:#fb7185;font-size:.82rem;min-height:1.2em;margin-top:8px}
+#dash{display:none;padding:110px 0 60px;min-height:100svh}.dashon #dash{display:block}.dashon #home{display:none}
+.dl{display:grid;grid-template-columns:230px 1fr;gap:18px}.side{padding:16px;height:fit-content;position:sticky;top:calc(90px + env(safe-area-inset-top,0px))}
+.side button{width:100%;text-align:start;border:0;background:none;padding:11px 14px;border-radius:12px;cursor:pointer;color:var(--mut);display:flex;gap:10px;align-items:center;font-size:.92rem}.side button.act,.side button:hover{background:var(--card);color:var(--fg)}
+.me{display:flex;gap:12px;align-items:center;padding:6px 6px 16px;border-bottom:1px solid var(--bd);margin-bottom:10px}.av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--a1),var(--a2));display:grid;place-items:center;font-weight:800;color:#fff}
+.main{padding:26px;min-height:420px}.demo{display:inline-block;font-size:.72rem;padding:3px 10px;border-radius:99px;background:rgba(251,191,36,.15);color:#fbbf24;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:14px 0}.stats div{padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--bd)}.stats b{font-size:1.8rem;display:block}
+.req{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--bd);font-size:.92rem}.req small{color:var(--mut);display:block}
+.tag{padding:3px 12px;border-radius:99px;font-size:.78rem;height:fit-content;background:rgba(34,211,238,.14);color:var(--a2)}.tag.ok{background:rgba(52,211,153,.14);color:#34d399}
+.bar{height:6px;border-radius:9px;background:var(--bd);overflow:hidden;width:120px;margin-top:6px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--a1),var(--a2))}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,120px);z-index:99;padding:13px 22px;transition:transform .4s;max-width:92vw;text-align:center;font-size:.9rem}#toast.on{transform:translate(-50%,0)}
+@media(max-width:860px){#hero .wrap{grid-template-columns:1fr}#stage{order:-1;height:340px}.steps{grid-template-columns:1fr;gap:70px}.steps::before{display:none}.fg{grid-template-columns:1fr 1fr}.dl{grid-template-columns:1fr}.side{position:static;display:flex;overflow-x:auto;gap:4px}.side .me{display:none}.side button{white-space:nowrap;width:auto}
+.links{display:none;position:absolute;top:70px;left:22px;right:22px;flex-direction:column;padding:12px;border-radius:20px;background:var(--bg2);border:1px solid var(--bd)}.links.on{display:flex}.burger{display:inline-flex}nav .auth{display:none}.links .auth{display:flex}}
+@media(min-width:861px){.links .auth{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+#cv{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.dbtn{display:none}.li .dbtn{display:inline-flex}.li .auth{display:none!important}
+@media(hover:hover) and (pointer:fine){.cc,.cc *{cursor:none!important}}
+#cur,#dot{position:fixed;top:0;left:0;pointer-events:none;z-index:200;border-radius:50%;opacity:0}
+#dot{width:6px;height:6px;margin:-3px 0 0 -3px;background:var(--a2);box-shadow:0 0 10px var(--a2);transition:scale .2s,opacity .3s}
+#cur{width:48px;height:48px;margin:-24px 0 0 -24px;border:1.5px solid var(--a2);scale:.3;transition:scale .3s cubic-bezier(.2,1.4,.4,1),opacity .25s}
+.cc #dot{opacity:1}.cc #cur.on{opacity:1;scale:1}.cc #cur.on+#dot{scale:0}
+.btn:hover,.more:hover,.links a:hover,.side button:hover,.tabs button:hover{outline:2px solid var(--a2);animation:oo .4s ease-out both}
+@keyframes oo{from{outline-offset:-3px;outline-color:transparent}to{outline-offset:5px;outline-color:var(--a2)}}
+.ops{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.ops .btn{padding:6px 12px;font-size:.8rem}.tag.no{background:rgba(251,113,133,.14);color:#fb7185}.req .tag{margin-top:6px;display:inline-block}
+[lang=fa] body{font-family:Vazirmatn,Sora,sans-serif}[lang=fa] *{letter-spacing:0!important}[lang=fa] .fa{display:none}[dir=rtl] .steps::before{transform:scaleX(-1)}
+.aur{position:fixed;inset:-25%;z-index:-1;pointer-events:none;background:conic-gradient(from 0deg at 30% 40%,transparent,rgba(139,92,246,.2),transparent 40%,rgba(34,211,238,.15),transparent 80%);filter:blur(70px);animation:spin 50s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+h1 span{background:linear-gradient(100deg,var(--a2),var(--a1),var(--a3),var(--a2));background-size:250% 100%;-webkit-background-clip:text;background-clip:text;animation:sh 7s ease-in-out infinite alternate}@keyframes sh{to{background-position:100% 0}}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,var(--a1),transparent 45%,var(--a2));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.45;transition:opacity .3s;pointer-events:none}.card:hover::before{opacity:1}
+.btn.pri{position:relative;overflow:hidden}.btn.pri::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:sw 4.500s ease-in-out infinite}@keyframes sw{60%,100%{left:130%}}
+.lic{position:absolute;inset-inline-end:2%;top:8%;padding:14px 18px;width:190px;display:grid;gap:3px;font-size:.82rem;animation:fl 7s ease-in-out infinite reverse}.lic .chip{width:32px;height:23px;border-radius:5px;background:linear-gradient(135deg,#fbbf24,#f59e0b);margin-bottom:4px}.lic span{color:var(--mut)}.lic em{position:absolute;top:12px;inset-inline-end:14px;color:#34d399;font-style:normal;font-weight:800}
+#hero::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:linear-gradient(90deg,transparent,var(--a2),var(--a1),transparent);opacity:.5}
+</style>
+</head>
+<body>
+<div class="aur"></div><canvas id="cv" aria-hidden="true"></canvas><nav><div class="wrap glass">
+<a class="logo" href="#home" id="lg"><i><svg class="i" style="width:15px;stroke:#fff" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.500-2-8-6-8-11V5z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg></i>Verify Fix</a>
+<div class="links" id="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#how">How It Works</a><a href="#about">About Us</a><a href="#contact">Contact</a>
+<span class="auth"><button class="btn" data-auth="login">Login</button><button class="btn pri" data-auth="register">Register</button></span></div>
+<button class="btn ico" id="lang" aria-label="Language"></button><button class="btn ico" id="th" aria-label="Toggle theme"></button>
+<span class="auth" style="display:flex;gap:8px"><button class="btn" data-auth="login">Login</button><button class="btn pri" data-auth="register">Register</button></span>
+<a class="btn pri dbtn" href="#dashboard">Dashboard</a><button class="btn ico burger" id="bg" aria-label="Menu"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></nav>
+
+<main id="home">
+<header id="hero"><div class="wrap">
+<div><h1>Your Digital Access, <span>Simplified.</span></h1>
+<p class="fa" dir="rtl" lang="fa">دنیای دیجیتال، بدون مرزهای اضافه.</p>
+<p class="lead">Your trusted partner for international account verification and digital service assistance.</p>
+<div class="cta-row"><button class="btn pri" data-go="request">Get Started</button><a class="btn" href="#services">Explore Services</a></div></div>
+<div id="stage">
+<div class="glass status"><span class="dot"></span><div><b>Verification status</b>Demo: driver’s license check complete</div></div><div class="glass lic"><i class="chip"></i><b>Driver’s license</b><span>Your own valid document</span><em>✓</em></div></div>
+</div></header>
+
+<section id="services"><div class="wrap">
+<h2 class="rv">Verification help, step by step</h2><p class="sub rv">We guide you through each platform’s official verification process, so you finish it correctly the first time.</p>
+<div class="grid" id="svc"></div></div></section>
+
+<section id="how"><div class="wrap">
+<h2 class="rv">How it works</h2><p class="sub rv">Three clear steps, and you see where your request stands at each one.</p>
+<div class="steps rv">
+<div class="glass step"><div class="num">1</div><h3>Submit your request</h3><p>Tell us the platform and what is blocking you.</p></div>
+<div class="glass step"><div class="num">2</div><h3>We review your requirements</h3><p>We check the platform’s official rules and tell you what applies to you.</p></div>
+<div class="glass step"><div class="num">3</div><h3>Receive verification assistance</h3><p>We walk you through each step until your account is verified.</p></div>
+</div></div></section>
+
+<section id="about"><div class="wrap">
+<h2 class="rv">Why Verify Fix?</h2><p class="sub rv">Verification is stressful when the rules are unclear. We make them clear.</p>
+<div class="grid" id="why"></div></div></section>
+
+<section><div class="wrap"><div class="glass cta rv"><h2>Ready to Get Verified?</h2><p class="sub" style="margin:0 auto 26px">Send your first request in under two minutes.</p><button class="btn pri" data-go="request">Start Your Request</button></div></div></section>
+</main>
+
+<main id="dash"><div class="wrap dl">
+<aside class="glass side" id="side"></aside>
+<div class="glass main" id="pane"></div></div></main>
+
+<footer id="contact"><div class="wrap"><div class="fg">
+<div><a class="logo" href="#home">Verify Fix</a><p style="margin-top:10px;max-width:34ch">Verification guidance for international accounts and services.</p></div>
+<div><h4>Quick links</h4><a href="#home">Home</a><a href="#how">How It Works</a><a href="#about">About Us</a></div>
+<div><h4>Services</h4><a href="#services">AI accounts</a><a href="#services">Websites</a><a href="#services">Phone and email</a></div>
+<div><h4>Contact</h4><a href="#contact">support@example.com</a><a href="#contact">+00 000 000 0000</a><a href="#contact">@verifyfix (placeholder)</a></div></div>
+<p class="note">© 2026 Verify Fix. We guide you through official verification channels. We never falsify documents or bypass identity checks.</p></div></footer>
+
+<div class="modal" id="md"><div class="glass box"><div class="tabs"><button data-t="login" class="act">Login</button><button data-t="register">Register</button><button class="btn ico" id="cl" aria-label="Close" style="width:34px;height:34px;flex:none;border-radius:50%"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<form id="fl"><label>Email or username</label><input name="u" required autocomplete="username"><label>Password</label><input name="p" type="password" required autocomplete="current-password">
+<div class="row"><label><input type="checkbox"> Remember me</label><a href="#" id="fp" style="color:var(--a2)">Forgot password?</a></div><div class="err"></div><button class="btn pri" style="width:100%;justify-content:center">Login</button></form>
+<form id="fr" hidden><label>Full name</label><input name="n" required autocomplete="name"><label>Email</label><input name="e" type="email" required autocomplete="email"><label>Password</label><input name="p" type="password" minlength="8" required autocomplete="new-password"><label>Confirm password</label><input name="c" type="password" required autocomplete="new-password">
+<div class="err"></div><button class="btn pri" style="width:100%;justify-content:center;margin-top:10px">Create account</button></form>
+<p style="font-size:.76rem;color:var(--mut);margin-top:14px;text-align:center">Frontend preview: nothing is sent or saved yet.</p></div></div>
+<div class="glass" id="toast" role="status"></div><div id="cur"></div><div id="dot"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const P={ai:'M12 8V4H8M5 8h14v11H5zM9 13h.01M15 13h.01',web:'M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18',ph:'M8 2h8v20H8zM11 18h2',ml:'M3 5h18v14H3zM3 7l9 6 9-6',pw:'M12 3v9M6.500 6.500a8 8 0 1011 0',id:'M3 5h18v14H3zM7 10h4M7 14h6M15 10h2',us:'M4 20c0-4 4-6 8-6s8 2 8 6M12 4a4 4 0 100 8 4 4 0 000-8z',pl:'M12 5v14M5 12h14',ac:'M3 12h4l3-8 4 16 3-8h4',ok:'M5 12l5 5 9-10',bl:'M6 8a6 6 0 0112 0c0 7 3 8 3 8H3s3-1 3-8M10 20h4',hp:'M12 3a9 9 0 100 18 9 9 0 000-18zM9.500 9a2.500 2.500 0 115 0c0 2-2.500 2-2.500 4M12 17h.01',hs:'M3 12a9 9 0 109-9M3 4v5h5M12 8v5l3 2',sun:'M12 8a4 4 0 100 8 4 4 0 000-8zM12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.500 1.500M17.500 17.500L19 19M5 19l1.500-1.500M17.500 6.500L19 5',moon:'M20 14A8 8 0 1110 4a7 7 0 0010 10z'};
+const ic=k=>`<svg class="i" viewBox="0 0 24 24"><path d="${P[k]}"/></svg>`;
+// Mock API layer: swap these for fetch('/api/...') calls to Cloudflare Workers + D1 later.
+const API='https://verifyfix-api.e-hosseini9998.workers.dev'; // paste your Worker URL here, for example 'https://verifyfix-api.you.workers.dev'
+let ME=null,TOK='';try{TOK=localStorage.getItem('vf-t')||''}catch(e){}
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function call(p,b){const r=await fetch(API+p,{method:b?'POST':'GET',headers:{'content-type':'application/json',authorization:'Bearer '+TOK},body:b?JSON.stringify(b):undefined}),d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'Something went wrong');return d}
+const api={async login(d){return API?call('/api/login',d):{ok:true,name:'Demo User',role:'user'}},async register(d){return API?call('/api/register',d):{ok:true}},async createRequest(d){return API?call('/api/requests',d):{ok:true,id:'VF-'+(1050+Math.floor(Math.random()*90))}},async listRequests(){if(!API)return DEMO;return (await call('/api/requests')).map(r=>({id:r.id,s:r.service,p:r.platform,st:r.status,pr:r.status=='accepted'?60:r.status=='done'?100:15,d:String(r.created_at||'').slice(0,10)}))}};
+const SV=[['ai','AI Account Verification','Get guided through verification for ChatGPT, Claude, Gemini and other AI services.'],['web','International Website Verification','Understand what a site requires and how to meet it through its official process.'],['ph','Phone Verification Assistance','Help choosing a method that works for SMS and call-based checks.'],['ml','Email Verification Assistance','Fix undelivered codes and set up the right address for your account.'],['pw','Account Activation Support','Move a stuck or pending account to active.'],['id','Identity Verification Guidance','Learn how to submit your own valid documents, such as a driver’s license, the way each platform expects.']];
+$('#svc').innerHTML=SV.map(s=>`<div class="glass card rv"><div class="ic">${ic(s[0])}</div><h3>${s[1]}</h3><p>${s[2]}</p><button class="more" data-go="request" data-s="${s[1]}">Learn more</button></div>`).join('');
+const WY=[['us','Professional assistance','People who know each platform’s verification flow.'],['ac','Transparent process','You see every step and status.'],['pw','Privacy-focused handling','We ask only for what the platform needs.'],['ok','Clear pricing','The price is shown before you confirm.'],['hp','Customer support','Ask a question at any point in a request.'],['id','Secure communication','Documents are never shared over open channels.']];
+$('#why').innerHTML=WY.map(s=>`<div class="glass card rv"><div class="ic">${ic(s[0])}</div><h3>${s[1]}</h3><p style="margin:0">${s[2]}</p></div>`).join('');
+// theme
+const th=$('#th');function setT(t){document.documentElement.dataset.theme=t;th.innerHTML=ic(t=='dark'?'sun':'moon');if(window.setSceneTheme)setSceneTheme(t)}setT('dark');th.onclick=()=>setT(document.documentElement.dataset.theme=='dark'?'light':'dark');
+// toast
+const FA={'Home':'خانه','Services':'خدمات','How It Works':'روش کار','About Us':'درباره ما','Contact':'تماس','Login':'ورود','Register':'ثبت‌نام','Your Digital Access,':'دنیای دیجیتال،','Simplified.':'بدون مرزهای اضافه.','Your trusted partner for international account verification and digital service assistance.':'همراه مطمئن شما برای احراز هویت حساب‌های بین‌المللی و دریافت خدمات دیجیتال.','Get Started':'شروع کنید','Explore Services':'مشاهده خدمات','Verification status':'وضعیت احراز','Demo: driver’s license check complete':'نمونه: بررسی گواهینامه کامل شد','Driver’s license':'گواهینامه','Your own valid document':'مدرک معتبر خودتان','Verification help, step by step':'راهنمای احراز هویت، قدم‌به‌قدم','We guide you through each platform’s official verification process, so you finish it correctly the first time.':'ما شما را در مسیر رسمی احراز هر پلتفرم همراهی می‌کنیم تا از بار اول درست انجامش دهید.','Learn more':'بیشتر بدانید','AI Account Verification':'احراز حساب هوش مصنوعی','Get guided through verification for ChatGPT, Claude, Gemini and other AI services.':'راهنمایی برای احراز حساب ChatGPT، Claude، Gemini و سایر سرویس‌های هوش مصنوعی.','International Website Verification':'احراز سایت‌های بین‌المللی','Understand what a site requires and how to meet it through its official process.':'بفهمید هر سایت چه می‌خواهد و چطور از مسیر رسمی انجامش دهید.','Phone Verification Assistance':'کمک در احراز تلفن','Help choosing a method that works for SMS and call-based checks.':'کمک برای انتخاب روش مناسب در تأیید پیامکی و تماسی.','Email Verification Assistance':'کمک در احراز ایمیل','Fix undelivered codes and set up the right address for your account.':'رفع مشکل نرسیدن کد و انتخاب ایمیل مناسب برای حساب.','Account Activation Support':'پشتیبانی فعال‌سازی حساب','Move a stuck or pending account to active.':'حساب گیرکرده یا در انتظار را فعال کنید.','Identity Verification Guidance':'راهنمای احراز هویت','Learn how to submit your own valid documents, such as a driver’s license, the way each platform expects.':'یاد بگیرید مدارک معتبر خودتان، مثل گواهینامه، را مطابق انتظار هر پلتفرم ارسال کنید.','How it works':'روش کار','Three clear steps, and you see where your request stands at each one.':'سه مرحله روشن، و در هر مرحله وضعیت درخواستتان را می‌بینید.','Submit your request':'درخواست را ثبت کنید','Tell us the platform and what is blocking you.':'پلتفرم و مشکلتان را بگویید.','We review your requirements':'نیازمندی‌ها را بررسی می‌کنیم','We check the platform’s official rules and tell you what applies to you.':'قوانین رسمی پلتفرم را بررسی و موارد مربوط به شما را اعلام می‌کنیم.','Receive verification assistance':'راهنمایی احراز را دریافت کنید','We walk you through each step until your account is verified.':'تا تأیید حساب، قدم‌به‌قدم کنارتان هستیم.','Why Verify Fix?':'چرا Verify Fix؟','Verification is stressful when the rules are unclear. We make them clear.':'وقتی قوانین مبهم است، احراز استرس‌زاست. ما آن‌ها را روشن می‌کنیم.','Professional assistance':'پشتیبانی حرفه‌ای','People who know each platform’s verification flow.':'افرادی که مسیر احراز هر پلتفرم را می‌شناسند.','Transparent process':'فرایند شفاف','You see every step and status.':'همه مراحل و وضعیت‌ها را می‌بینید.','Privacy-focused handling':'حفظ حریم خصوصی','We ask only for what the platform needs.':'فقط همان چیزی را می‌خواهیم که پلتفرم لازم دارد.','Clear pricing':'قیمت روشن','The price is shown before you confirm.':'قیمت پیش از تأیید نمایش داده می‌شود.','Customer support':'پشتیبانی مشتری','Ask a question at any point in a request.':'در هر مرحله می‌توانید سؤال بپرسید.','Secure communication':'ارتباط امن','Documents are never shared over open channels.':'مدارک هرگز از کانال‌های باز ارسال نمی‌شوند.','Ready to Get Verified?':'آماده احراز هستید؟','Send your first request in under two minutes.':'اولین درخواستتان را در کمتر از دو دقیقه ثبت کنید.','Start Your Request':'ثبت درخواست','Verification guidance for international accounts and services.':'راهنمای احراز حساب‌ها و سرویس‌های بین‌المللی.','Quick links':'دسترسی سریع','AI accounts':'حساب‌های هوش مصنوعی','Websites':'وب‌سایت‌ها','Phone and email':'تلفن و ایمیل','© 2026 Verify Fix. We guide you through official verification channels. We never falsify documents or bypass identity checks.':'© 2026 Verify Fix. ما از مسیرهای رسمی راهنمایی می‌کنیم. هرگز مدرک جعل نمی‌کنیم و بررسی هویت را دور نمی‌زنیم.','Email or username':'ایمیل یا نام کاربری','Password':'رمز عبور','Remember me':'مرا به خاطر بسپار','Forgot password?':'رمز را فراموش کرده‌اید؟','Full name':'نام کامل','Email':'ایمیل','Confirm password':'تکرار رمز عبور','Create account':'ساخت حساب','Frontend preview: nothing is sent or saved yet.':'پیش‌نمایش ظاهری: هنوز چیزی ارسال یا ذخیره نمی‌شود.','Overview':'نمای کلی','New request':'درخواست جدید','Active':'فعال','Completed':'تکمیل‌شده','History':'تاریخچه','Notifications':'اعلان‌ها','Support':'پشتیبانی','Demo User':'کاربر نمونه','Demonstration data':'داده نمایشی','Welcome back, Demo':'خوش آمدید','Total':'کل','Active requests':'درخواست‌های فعال','Completed requests':'درخواست‌های تکمیل‌شده','Request history':'تاریخچه درخواست‌ها','New verification request':'درخواست احراز جدید','Service':'سرویس','Platform':'پلتفرم','What is blocking you?':'مشکل شما چیست؟','Submit request':'ثبت درخواست','In progress':'در حال انجام','Send a question about a request. Replies will work once the backend is connected.':'درباره یک درخواست سؤال بفرستید. پاسخ‌دادن بعد از اتصال بک‌اند کار می‌کند.','Send message':'ارسال پیام','VF-1042: we need a clearer screenshot of the error.':'VF-1042: به اسکرین‌شات واضح‌تری از خطا نیاز داریم.','VF-1031 is complete. Your account is verified.':'VF-1031 کامل شد. حساب شما تأیید شده است.','New: guides for more AI platforms (demo notice).':'جدید: راهنمای پلتفرم‌های بیشتر (اعلان نمایشی).','For example: ChatGPT':'مثلاً ChatGPT','How can we help?':'چطور کمکتان کنیم؟','Password reset will work once the backend is connected.':'بازیابی رمز بعد از اتصال بک‌اند کار می‌کند.','Demo login: nothing was sent or saved.':'ورود نمایشی: چیزی ارسال یا ذخیره نشد.','Demo account created: nothing was saved.':'حساب نمایشی ساخته شد: چیزی ذخیره نشد.','Request added to this preview only. It is not saved.':'درخواست فقط در این پیش‌نمایش اضافه شد و ذخیره نمی‌شود.','Demo only: your message was not sent.':'فقط نمایشی: پیام شما ارسال نشد.','Passwords do not match. Retype the confirmation.':'رمزها یکسان نیستند. تکرار رمز را دوباره بنویسید.'};
+let L='fa';try{L=localStorage.getItem('vf-l')||'fa'}catch(e){}
+const T=s=>L=='fa'&&FA[s]||s;
+function tr(){const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(n.parentNode.closest('script,style'))continue;if(n._o===undefined)n._o=n.nodeValue;const t=n._o.trim();n.nodeValue=(L=='fa'&&t&&FA[t])?n._o.replace(t,FA[t]):n._o}$$('[placeholder]').forEach(e=>{e._p=e._p||e.placeholder;e.placeholder=T(e._p)})}
+function setL(l){L=l;try{localStorage.setItem('vf-l',l)}catch(e){}document.documentElement.lang=l;document.documentElement.dir=l=='fa'?'rtl':'ltr';$('#lang').textContent=l=='fa'?'EN':'فا';document.title=l=='fa'?'Verify Fix — دسترسی دیجیتال، ساده':'Verify Fix — Your Digital Access, Simplified';tr()}
+$('#lang').onclick=()=>setL(L=='fa'?'en':'fa');
+Object.assign(FA,{'Dashboard':'داشبورد','Admin panel':'پنل ادمین','Log out':'خروج','All requests':'همه درخواست‌ها','Users':'کاربران','Manager: full access.':'مدیر: دسترسی کامل.','Admin: accept or reject requests.':'ادمین: پذیرش یا رد درخواست‌ها.','Accept':'قبول','Reject':'رد','Mark done':'انجام شد','Edit':'ویرایش','Delete':'حذف','Save':'ذخیره','Click again to delete':'برای حذف دوباره بزنید','Pending':'در انتظار','Accepted':'پذیرفته‌شده','Rejected':'ردشده','Role updated.':'نقش به‌روز شد.','Request sent.':'درخواست ارسال شد.','Welcome back.':'خوش آمدید.','Account created.':'حساب ساخته شد.','Email already used':'این ایمیل قبلاً استفاده شده.','Wrong email or password':'ایمیل یا رمز اشتباه است.','Login required':'ابتدا وارد شوید.','Not allowed':'اجازه ندارید.','Manager only':'فقط مدیر.','Check your email and password (8+ characters)':'ایمیل و رمز (حداقل ۸ کاراکتر) را بررسی کنید.','Something went wrong':'مشکلی پیش آمد.','No requests yet.':'هنوز درخواستی نیست.'});
+let tt;function toast(m){const t=$('#toast');t.textContent=T(m);t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),3200)}
+// reveal + tilt
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
+const watch=()=>$$('.rv:not(.in)').forEach(e=>io.observe(e));watch();
+document.addEventListener('mousemove',e=>{const c=e.target.closest&&e.target.closest('.card');if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${x*10}deg) rotateX(${-y*10}deg) translateY(-4px)`});
+document.addEventListener('mouseout',e=>{const c=e.target.closest&&e.target.closest('.card');if(c)c.style.transform=''});
+// modal
+const md=$('#md');function tab(t){$$('.tabs [data-t]').forEach(b=>b.classList.toggle('act',b.dataset.t==t));$('#fl').hidden=t!='login';$('#fr').hidden=t!='register'}
+function openM(t){tab(t);md.classList.add('on');setTimeout(()=>md.querySelector('form:not([hidden]) input').focus(),50)}
+$$('[data-auth]').forEach(b=>b.onclick=()=>{$('#links').classList.remove('on');openM(b.dataset.auth)});
+$$('.tabs [data-t]').forEach(b=>b.onclick=()=>tab(b.dataset.t));$('#cl').onclick=()=>md.classList.remove('on');md.onclick=e=>{if(e.target==md)md.classList.remove('on')};
+addEventListener('keydown',e=>{if(e.key=='Escape')md.classList.remove('on')});
+$('#fp').onclick=e=>{e.preventDefault();toast('Password reset will work once the backend is connected.')};
+$('#fl').onsubmit=async e=>{e.preventDefault();const f=e.target,er=f.querySelector('.err');er.textContent='';try{const r=await api.login(Object.fromEntries(new FormData(f)));TOK=r.token||'';ME={name:r.name,email:r.email,role:r.role||'user'};try{localStorage.setItem('vf-t',TOK)}catch(x){}md.classList.remove('on');toast(API?'Welcome back.':'Demo login: nothing was sent or saved.');afterAuth();location.hash='dashboard';route()}catch(x){er.textContent=T(x.message)}};
+$('#fr').onsubmit=async e=>{e.preventDefault();const f=e.target,d=Object.fromEntries(new FormData(f)),er=f.querySelector('.err');if(d.p!==d.c){er.textContent=T('Passwords do not match. Retype the confirmation.');return}er.textContent='';try{await api.register(d);const r=await api.login({u:d.e,p:d.p});TOK=r.token||'';ME={name:r.name||d.n,email:r.email,role:r.role||'user'};try{localStorage.setItem('vf-t',TOK)}catch(x){}md.classList.remove('on');toast(API?'Account created.':'Demo account created: nothing was saved.');afterAuth();location.hash='dashboard';route()}catch(x){er.textContent=T(x.message)}};
+$$('[data-go=request]').forEach(b=>b.onclick=()=>{window.pre=b.dataset.s;location.hash='dashboard';setTimeout(()=>pane('new'),0)});
+// menu
+$('#bg').onclick=()=>$('#links').classList.toggle('on');$('#links').onclick=e=>{if(e.target.tagName=='A')$('#links').classList.remove('on')};
+// dashboard (demonstration data)
+const DEMO=[{id:'VF-1042',s:'AI Account Verification',p:'ChatGPT',st:'accepted',pr:65,d:'Dec 17'},{id:'VF-1040',s:'Email Verification Assistance',p:'Gemini',st:'pending',pr:30,d:'Dec 15'},{id:'VF-1031',s:'Phone Verification Assistance',p:'Claude',st:'done',pr:100,d:'Dec 02'},{id:'VF-1022',s:'Identity Verification Guidance',p:'Example site',st:'done',pr:100,d:'Nov 21'}];
+const NT=['VF-1042: we need a clearer screenshot of the error.','VF-1031 is complete. Your account is verified.','New: guides for more AI platforms (demo notice).'];
+const TABS=[['ac','overview','Overview'],['pl','new','New request'],['ac','active','Active'],['ok','done','Completed'],['hs','hist','History'],['bl','note','Notifications'],['hp','help','Support']];
+function buildSide(){const adm=ME&&(ME.role=='admin'||ME.role=='manager'),nm=ME?ME.name:'Demo User',tb=TABS.concat(adm?[['us','admin','Admin panel']]:[]).concat(ME?[['pw','out','Log out']]:[]);$('#side').innerHTML=`<div class='me'><div class='av'>${esc(nm[0]||'?').toUpperCase()}</div><div><b>${esc(nm)}</b><small style='display:block;color:var(--mut)'>${ME?esc(ME.role):'demo@example.com'}</small></div></div>`+tb.map(t=>`<button data-p='${t[1]}'>${ic(t[0])}${t[2]}</button>`).join('');$$('#side button').forEach(b=>b.onclick=()=>pane(b.dataset.p));tr()}
+function afterAuth(){document.body.classList.toggle('li',!!ME);buildSide()}
+buildSide();
+const stl=s=>({pending:'Pending',accepted:'Accepted',rejected:'Rejected',done:'Completed'}[s]||s);
+const rq=r=>`<div class='req'><div><b>${esc(r.s)}</b><small>${esc(r.id)} · ${esc(r.p)} · ${esc(r.d)}</small>${r.st=='pending'||r.st=='accepted'?`<div class='bar'><i style='width:${+r.pr||15}%'></i></div>`:''}</div><span class='tag ${r.st=='done'||r.st=='accepted'?'ok':r.st=='rejected'?'no':''}'>${stl(r.st)}</span></div>`;
+const ST=['accepted','rejected','done'],LB={accepted:'Accept',rejected:'Reject',done:'Mark done'};
+async function adminPane(){const mg=ME&&ME.role=='manager';let R=[],U=[];try{R=(await call('/api/admin/requests')).rows;if(mg)U=(await call('/api/admin/users')).rows}catch(x){$('#pane').innerHTML='<p>'+esc(T(x.message))+'</p>';return}
+$('#pane').innerHTML=`<h2 style='font-size:1.6rem'>Admin panel</h2><p class='sub' style='margin-bottom:12px'>${mg?'Manager: full access.':'Admin: accept or reject requests.'}</p><h3>All requests</h3>`+(R.length?R.map(r=>`<div class='req'><div><b>${esc(r.service)}</b><small>${esc(r.id)} · ${esc(r.platform)} · ${esc(r.name)} (${esc(r.email)})</small><small>${esc(r.note)}</small><span class='tag ${r.status=='rejected'?'no':r.status=='pending'?'':'ok'}'>${stl(r.status)}</span></div><div class='ops'>${ST.map(s=>`<button class='btn' data-a='${s}' data-id='${esc(r.id)}'>${LB[s]}</button>`).join('')}${mg?`<button class='btn' data-a='edit' data-id='${esc(r.id)}' data-s='${esc(r.service)}' data-p='${esc(r.platform)}' data-n='${esc(r.note)}'>Edit</button><button class='btn' data-a='del' data-id='${esc(r.id)}'>Delete</button>`:''}</div></div>`).join(''):`<p class='sub'>No requests yet.</p>`)+(mg?`<h3 style='margin-top:28px'>Users</h3>`+U.map(u=>`<div class='req'><div><b>${esc(u.name)}</b><small>${esc(u.email)}</small></div><select data-u='${esc(u.email)}' style='width:auto'${u.email==ME.email?' disabled':''}>${['user','admin','manager'].map(o=>`<option${o==u.role?' selected':''}>${o}</option>`).join('')}</select></div>`).join(''):'');tr()}
+$('#pane').onclick=async e=>{const b=e.target.closest('[data-a]');if(!b)return;const id=b.dataset.id,a=b.dataset.a;try{if(a=='del'){if(!b.dataset.sure){b.dataset.sure=1;b.textContent=T('Click again to delete');return}await call('/api/admin/delete',{id})}else if(a=='edit'){b.closest('.req').innerHTML=`<div style='flex:1;display:grid;gap:6px'><input value='${esc(b.dataset.s)}'><input value='${esc(b.dataset.p)}'><textarea rows='2'>${esc(b.dataset.n)}</textarea></div><button class='btn pri' data-a='save' data-id='${esc(id)}'>${T('Save')}</button>`;return}else if(a=='save'){const i=b.closest('.req').querySelectorAll('input,textarea');await call('/api/admin/edit',{id,service:i[0].value,platform:i[1].value,note:i[2].value})}else await call('/api/admin/status',{id,status:a});adminPane()}catch(x){toast(x.message)}};
+$('#pane').onchange=async e=>{const s=e.target.closest('[data-u]');if(!s)return;try{await call('/api/admin/role',{email:s.dataset.u,role:s.value});toast('Role updated.')}catch(x){toast(x.message);adminPane()}};
+async function pane(p){$$('#side button').forEach(b=>b.classList.toggle('act',b.dataset.p==p));if(p=='out'){TOK='';ME=null;try{localStorage.removeItem('vf-t')}catch(x){}afterAuth();location.hash='home';return}if(p=='admin')return adminPane();let R=DEMO;try{R=await api.listRequests()}catch(x){R=[];toast(x.message)}const D=API?'':'<span class="demo">Demonstration data</span>',a=R.filter(r=>r.st=='pending'||r.st=='accepted'),c=R.filter(r=>r.st=='done');let h='';
+if(p=='overview')h=`${D}<h2 style="font-size:1.6rem">Welcome back, Demo</h2><div class="stats"><div><b>${a.length}</b>Active</div><div><b>${c.length}</b>Completed</div><div><b>${R.length}</b>Total</div></div><h3>Active requests</h3>${a.map(rq).join('')}`;
+if(p=='new')h=`<h2 style="font-size:1.6rem">New verification request</h2><form id="nf"><label>Service</label><select name="s">${SV.map(s=>`<option value="${s[1]}" ${s[1]==window.pre?'selected':''}>${s[1]}</option>`).join('')}</select><label>Platform</label><input name="p" required placeholder="For example: ChatGPT"><label>What is blocking you?</label><textarea name="n" rows="4" required></textarea><div class="err"></div><button class="btn pri" style="margin-top:12px">Submit request</button></form>`;
+if(p=='active')h=D+'<h2 style="font-size:1.6rem">Active requests</h2>'+a.map(rq).join('');
+if(p=='done')h=D+'<h2 style="font-size:1.6rem">Completed requests</h2>'+c.map(rq).join('');
+if(p=='hist')h=D+'<h2 style="font-size:1.6rem">Request history</h2>'+R.map(rq).join('');
+if(p=='note')h=D+'<h2 style="font-size:1.6rem">Notifications</h2>'+NT.map(n=>`<div class="req">${n}</div>`).join('');
+if(p=='help')h=`<h2 style="font-size:1.6rem">Support</h2><p class="sub">Send a question about a request. Replies will work once the backend is connected.</p><form id="hf"><textarea rows="4" required placeholder="How can we help?"></textarea><button class="btn pri" style="margin-top:12px">Send message</button></form>`;
+$('#pane').innerHTML=h;tr();const nf=$('#nf');if(nf)nf.onsubmit=async e=>{e.preventDefault();const d=Object.fromEntries(new FormData(nf));let r;try{r=await api.createRequest(d)}catch(x){toast(x.message);return}if(!API)DEMO.unshift({id:r.id,s:d.s,p:d.p,st:'pending',pr:15,d:'Today'});toast(API?'Request sent.':'Request added to this preview only. It is not saved.');pane('active')};
+const hf=$('#hf');if(hf)hf.onsubmit=e=>{e.preventDefault();hf.reset();toast('Demo only: your message was not sent.')}}
+$$('#side button').forEach(b=>b.onclick=()=>pane(b.dataset.p));
+function route(){const h=location.hash.slice(1);const d=h=='dashboard';if(d&&API&&!TOK){location.hash='home';openM('login');return}document.body.classList.toggle('dashon',d);if(d){pane($('#side .act')?.dataset.p||'overview');scrollTo(0,0)}else if(h&&$('#'+h)){setTimeout(()=>$('#'+h).scrollIntoView(),30)}watch()}
+addEventListener('hashchange',route);route();setL(L);if(API&&TOK)call('/api/me').then(r=>{ME=r;afterAuth();route()}).catch(()=>{TOK='';try{localStorage.removeItem('vf-t')}catch(x){}route()});
+(function(){if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;const c=$('#cur'),d=$('#dot');document.documentElement.classList.add('cc');let x=-99,y=-99,rx=-99,ry=-99;addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;d.style.transform=`translate(${x}px,${y}px)`;c.classList.toggle('on',!!(e.target.closest&&e.target.closest('a,button,select,input,textarea,label,.more')))});(function f(){rx+=(x-rx)*.2;ry+=(y-ry)*.2;c.style.transform=`translate(${rx}px,${ry}px)`;requestAnimationFrame(f)})()})();
+$('#lg').onclick=()=>{if(!location.hash||location.hash=='#home')scrollTo({top:0})};
+// 3D scene
+(function(){const cv=$('#cv'),st=$('#stage');if(!window.THREE)return;const R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(45,1,.1,100);C.position.z=7;
+const L1=new THREE.PointLight(0x8b5cf6,3,30);L1.position.set(-4,3,5);const L2=new THREE.PointLight(0x22d3ee,3,30);L2.position.set(4,-2,5);S.add(L1,L2,new THREE.AmbientLight(0x6070ff,.6));
+const H=new THREE.Group();S.add(H);const G=new THREE.Group();H.add(G);const V=new THREE.Vector3();
+const sh=new THREE.Shape();sh.moveTo(0,1.5);sh.lineTo(1.15,1.05);sh.lineTo(1.15,.1);sh.quadraticCurveTo(1.15,-1,0,-1.6);sh.quadraticCurveTo(-1.15,-1,-1.15,.1);sh.lineTo(-1.15,1.05);sh.closePath();
+const sm=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:.4,bevelEnabled:true,bevelSize:.08,bevelThickness:.08,bevelSegments:4,curveSegments:24}),new THREE.MeshStandardMaterial({color:0x4527c9,metalness:.7,roughness:.22,emissive:0x1b0e6b,emissiveIntensity:.6}));sm.position.z=-.2;G.add(sm);
+const km=new THREE.MeshStandardMaterial({color:0x22d3ee,emissive:0x22d3ee,emissiveIntensity:.9,metalness:.3,roughness:.3});
+const cs=new THREE.Shape();[[-.52,.02],[-.196,-.305],[.6,.517],[.8,.323],[-.195,-.704],[-.72,-.18]].forEach((p,i)=>i?cs.lineTo(p[0],p[1]):cs.moveTo(p[0],p[1]));cs.closePath();
+sm.add(new THREE.LineSegments(new THREE.EdgesGeometry(sm.geometry,30),new THREE.LineBasicMaterial({color:0x22d3ee})));
+const pl=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:.05,bevelEnabled:false}),new THREE.MeshStandardMaterial({color:0x7c5cff,emissive:0x3a1fb0,emissiveIntensity:.5,metalness:.4,roughness:.15,transparent:true,opacity:.85}));pl.scale.set(.8,.8,1);pl.position.z=.3;G.add(pl);
+const ck=new THREE.Mesh(new THREE.ExtrudeGeometry(cs,{depth:.2,bevelEnabled:true,bevelSize:.04,bevelThickness:.05,bevelSegments:4}),km);ck.position.set(0,.1,.4);ck.scale.set(.95,.95,1);G.add(ck);
+const gc=document.createElement('canvas');gc.width=gc.height=256;const gx=gc.getContext('2d'),gg=gx.createRadialGradient(128,128,0,128,128,128);gg.addColorStop(0,'rgba(139,92,246,.55)');gg.addColorStop(.5,'rgba(34,211,238,.15)');gg.addColorStop(1,'rgba(0,0,0,0)');gx.fillStyle=gg;gx.fillRect(0,0,256,256);
+const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(gc),blending:THREE.AdditiveBlending,depthWrite:false}));sp.scale.set(9,9,1);sp.position.z=-1.5;H.add(sp);
+const rings=[[2.4,0x22d3ee,1.2,.2],[2.9,0x8b5cf6,.4,.9],[3.4,0x3b82f6,.9,-.7]].map(([r,c,x,y])=>{const m=new THREE.Mesh(new THREE.TorusGeometry(r,.014,8,160),new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:.75}));m.rotation.set(x,y,0);H.add(m);const o=new THREE.Mesh(new THREE.SphereGeometry(.07,12,12),new THREE.MeshBasicMaterial({color:c}));m.add(o);m.userData={o,r,s:Math.random()*6};return m});
+const cards=[[-2.6,1.6,1],[2.7,-1.4,1.5],[2.4,1.9,-.5]].map(([x,y,z],i)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(1,.62,.05),new THREE.MeshPhysicalMaterial({color:i%2?0x22d3ee:0x8b5cf6,transparent:true,opacity:.28,roughness:.1,metalness:.2}));m.position.set(x,y,z);m.userData={y,i};H.add(m);return m});
+const N=900,pg=new THREE.BufferGeometry(),pp=new Float32Array(N*3);for(let i=0;i<N*3;i++)pp[i]=(Math.random()-.5)*(i%3==0?26:i%3==1?15:10);pg.setAttribute('position',new THREE.BufferAttribute(pp,3));
+const pm=new THREE.PointsMaterial({size:.04,color:0x9fe8ff,transparent:true,opacity:.8,blending:THREE.AdditiveBlending,depthWrite:false});const pts=new THREE.Points(pg,pm);S.add(pts);
+window.setSceneTheme=t=>{pm.blending=t=='dark'?THREE.AdditiveBlending:THREE.NormalBlending;pm.color.set(t=='dark'?0x9fe8ff:0x5b6bff);pm.needsUpdate=true};
+let mx=0,my=0,vis=true,t0=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+function rs(){const w=innerWidth,h=innerHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix()}addEventListener('resize',rs);rs();
+document.addEventListener('visibilitychange',()=>{vis=!document.hidden;if(vis)loop()});
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function loop(t=0){if(!vis)return;requestAnimationFrame(loop);const s=t/1000;const rc=st.getBoundingClientRect();H.visible=rc.width>0;if(H.visible){C.updateMatrixWorld();V.set((rc.left+rc.width/2)/innerWidth*2-1,-((rc.top+rc.height/2)/innerHeight*2-1),.5).unproject(C).sub(C.position);V.multiplyScalar(-C.position.z/V.z);H.position.copy(C.position).add(V);H.scale.setScalar(Math.min(rc.width,rc.height)/innerHeight*5.8/7.4)}
+G.rotation.y+=((mx*1.1)-G.rotation.y)*.05;G.rotation.x+=((my*.6)-G.rotation.x)*.05;G.position.y=rm?0:Math.sin(s)*.12;ck.position.z=rm?.4:.46+Math.sin(s*2)*.06;
+rings.forEach((r,i)=>{if(!rm)r.rotation.z=s*.25*(i%2?-1:1);const u=r.userData,q=s*.8+u.s;u.o.position.set(Math.cos(q)*u.r,Math.sin(q)*u.r,0)});
+cards.forEach(c=>{c.position.y=c.userData.y+(rm?0:Math.sin(s+c.userData.i*2)*.18);c.rotation.y=mx*.8+.3*(c.userData.i-1);c.rotation.x=my*.4});
+if(!rm)pts.rotation.y=s*.03;pts.position.x=-mx*.5;L1.position.x=-4+mx*4;
+R.render(S,C)}
+loop();})();
+</script>
+</body>
+</html>
